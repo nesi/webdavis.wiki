@@ -20,29 +20,29 @@ iRODS/SRB is widely used by many research groups in the world. Quite a few diffe
 == How to Use ==
 
 
-* [[General General]]
-* [[Windows Windows]]
-* [[Mac Mac]]
-* [[Linux Linux]]
-* [[Browser Browser Mode]]
-* [[iPhone iPhone]]
-* [[SymbianS60 Symbian S60]]
-* [[CLI Command-line Clients]]
-* [[OpenDAP OpenDAP]]
-* [[REST REST API]]
+* [[General|General]]
+* [[Windows|Windows]]
+* [[Mac|Mac]]
+* [[Linux|Linux]]
+* [[Browser|Browser Mode]]
+* [[iPhone|iPhone]]
+* [[SymbianS60|Symbian S60]]
+* [[CLI|Command-line Clients]]
+* [[OpenDAP|OpenDAP]]
+* [[REST|REST API]]
 
 == How to Install ==
 
-* [[Installation Installation]]
-* [[Configuration Configuration]]
-* [[Update Update]]
-* [[QuickShare QuickShare]]
-* [[DynamicObjects Dynamic Objects]]
-* [[DynamicUIReload Dynamic Configuration Reload]]
-* [[AnonymousAccess Anonymous Access]]
-* [[Shibboleth Shibboleth SP installation and integration with Davis]]
-* [[Evaluation Evaluation]]
-* [[Publications Publications & Presentations]]
+* [[Installation|Installation]]
+* [[Configuration|Configuration]]
+* [[Update|Update]]
+* [[QuickShare|QuickShare]]
+* [[DynamicObjects|Dynamic Objects]]
+* [[DynamicUIReload|Dynamic Configuration Reload]]
+* [[AnonymousAccess|Anonymous Access]]
+* [[Shibboleth|Shibboleth SP installation and integration with Davis]]
+* [[Evaluation|Evaluation]]
+* [[Publications|Publications & Presentations]]
 
 == Release Notes ==
 
